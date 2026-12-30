@@ -1,0 +1,32 @@
+{
+  "eval_seed": 82741,
+  "train_size": 500,
+  "val_size": 100,
+  "test_size": 200,
+  "test_n": [
+    20,
+    50
+  ],
+  "preference_count": 21,
+  "samples": 16,
+  "rounds": 10,
+  "epochs": 5,
+  "batch": 64,
+  "learning_rate": 0.0001,
+  "temperature": 1.0,
+  "scalar": "weighted",
+  "model": {
+    "dim": 64,
+    "heads": 4,
+    "layers": 3,
+    "capacity_head": true
+  },
+  "selection_n": 50,
+  "n": 20,
+  "seed": 33,
+  "test_seed": 12948031,
+  "head_lr": 0.02,
+  "mode": "RSI-Transformer-AdaptiveTemp-CapacityAware",
+  "hybrid_alpha": 0.5,
+  "groups": 1
+}

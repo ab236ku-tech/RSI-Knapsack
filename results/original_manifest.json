@@ -1,0 +1,29 @@
+{
+  "runtime": {
+    "device": "cuda",
+    "threads": 2,
+    "torch": "2.5.1+cu124",
+    "numpy": "2.1.3",
+    "python": "3.12.3",
+    "gpu": "NVIDIA GeForce RTX 3090"
+  },
+  "smoke": false,
+  "code": {
+    "adaptive.py": "b015f0de828be521d3293cd2771e6d051dc9dd0a6bc8b981c6bcd5c552aa5ee3",
+    "convergence.py": "f1ea04dd884e8b1a876bed3a96e22ad79cf3107889337ca726bdad0bd516061a",
+    "decoder.py": "ccfeac667672f11ef028fe622728579effd1d45cfd201358ea337f13c35a31f9",
+    "experiment.py": "437b2aff0547cefbd0c951d58cd8b1a664e2fec83d6fc3914fbc3cc6259cbca6",
+    "names.py": "8fea8528effab2811e9e0eba2eee6b101bac206dc1a555b34ed787bbcce2692c",
+    "plot_history.py": "65d0e8b19cfb11e9b97ec70a21dc648aefa82f659b6ca9527041bcfca4090a48",
+    "policy.py": "9581e515f4ddbec7fe23c69e0a7da84018c4066c283ee882fad04394aed76dfe",
+    "problem.py": "6b309113e2d907e95197dedc1b225f6d35ea9bcc37f2c9579535c1c2d884a6f3",
+    "run.py": "ae23c59eae17ece5bcd9f34cbde0c391b5939508e39220b045bff340c853e07b",
+    "run_convergence.py": "abd31eb2985a5c6e630202c54702e1b6b9fdd17421e8bb9ca5c2ea98f155d260",
+    "test_convergence.py": "7e9424f03943601bff6bdf0ccba5b5fbc4e462932089fb669eac4ff9a9e6967e",
+    "test_final.py": "ad6c673a764d760a6ad903dcb618ca1c48aefc8130fc1c45f63ed1f996e7883d",
+    "train.py": "98639c8a09eedab0a243521220103037c8e2a26ddbf1cb62721f0333393a1642",
+    "verify.py": "fd221352f5062c27bbda9d65f57cfc7f47b954ff11f36f08835339f84aa12392",
+    "config.json": "f1270312405f7095520cf37a8b050237ba6f4c78a0521e47a75d83ba19141bfc",
+    "protocol.json": "e2aa87bbed70e91aefc24fb811ddd3131cb1ef865b7d8b2cb0cfb89c9bf254fa"
+  }
+}

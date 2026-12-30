@@ -1,0 +1,29 @@
+{
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "k": 8,
+  "decode_temperature": {
+    "20": 1.4,
+    "50": 1.0
+  },
+  "schedule": {
+    "20": [
+      0.7,
+      2.5,
+      22
+    ],
+    "50": [
+      0.5,
+      1.0,
+      32
+    ]
+  },
+  "selection_seed": 734090,
+  "selection_size": 80,
+  "test_seed": 12948031,
+  "test_size": 200,
+  "draw_seed": 936214
+}
